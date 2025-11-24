@@ -25,7 +25,8 @@
               }
             ],
             "styles": [
-              "src/styles.css"
+              "src/styles.scss",
+              "src/theme/styles/global-styles.scss"
             ]
           },
           "configurations": {
